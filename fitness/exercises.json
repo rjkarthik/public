@@ -193,7 +193,7 @@
     "name": "Cool Down Stretch",
     "type": "stretch",
     "equipment": ["bodyweight"],
-    "primaryMuscles": ["full body"],
+    "primaryMuscles": ["fullBody"],
     "secondaryMuscles": [],
     "difficulty": "beginner",
     "variations": ["Seated Forward Fold"],
