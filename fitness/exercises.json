@@ -1,0 +1,324 @@
+[
+  {
+    "id": "2bd57229-9d4e-4cf7-9089-0529b253cc55",
+    "name": "Barbell Squat",
+    "type": "strength",
+    "equipment": [
+      "barbell",
+      "rack"
+    ],
+    "primaryMuscles": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondaryMuscles": [
+      "hamstrings",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "variations": [
+      "Front Squat",
+      "Goblet Squat"
+    ],
+    "instructions": "Stand with feet shoulder-width apart, barbell on your shoulders. Lower into a squat until thighs are parallel to the ground, then return to standing.",
+    "videoURL": null,
+    "imageNames": [
+      "barbell_squat_1",
+      "barbell_squat_2"
+    ],
+    "duration": null,
+    "defaultSets": 4,
+    "defaultReps": 10,
+    "pyramidType": "ascending",
+    "tempo": "2-1-2",
+    "restBetweenSets": 90,
+    "notes": "Keep chest up and back straight.",
+    "isUserCreated": false
+  },
+  {
+    "id": "f5ec288c-826f-467a-a615-ace7e36e98b6",
+    "name": "Bench Press",
+    "type": "strength",
+    "equipment": [
+      "barbell",
+      "bench"
+    ],
+    "primaryMuscles": [
+      "chest"
+    ],
+    "secondaryMuscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "difficulty": "intermediate",
+    "variations": [
+      "Incline Bench Press",
+      "Dumbbell Bench Press"
+    ],
+    "instructions": "Lie flat on a bench with feet on the ground. Lower barbell to chest and press back up until arms are extended.",
+    "videoURL": null,
+    "imageNames": [
+      "bench_press_1",
+      "bench_press_2"
+    ],
+    "duration": null,
+    "defaultSets": 4,
+    "defaultReps": 8,
+    "pyramidType": "ascending",
+    "tempo": "2-1-2",
+    "restBetweenSets": 90,
+    "notes": "Avoid bouncing the bar off your chest.",
+    "isUserCreated": false
+  },
+  {
+    "id": "c454ee13-3aa3-4a36-bb9c-602d59dbdfcc",
+    "name": "Pull-Up",
+    "type": "bodyweight",
+    "equipment": [
+      "pull-up bar"
+    ],
+    "primaryMuscles": [
+      "lats"
+    ],
+    "secondaryMuscles": [
+      "biceps",
+      "core"
+    ],
+    "difficulty": "advanced",
+    "variations": [
+      "Chin-Up",
+      "Wide Grip Pull-Up"
+    ],
+    "instructions": "Hang from a pull-up bar with overhand grip. Pull yourself up until chin clears the bar, then lower slowly.",
+    "videoURL": null,
+    "imageNames": [
+      "pull_up_1"
+    ],
+    "duration": null,
+    "defaultSets": 3,
+    "defaultReps": 8,
+    "pyramidType": null,
+    "tempo": "2-1-2",
+    "restBetweenSets": 90,
+    "notes": "Engage lats, avoid swinging.",
+    "isUserCreated": false
+  },
+  {
+    "id": "708406a5-74c5-4d71-aba2-06155b46bff0",
+    "name": "Overhead Press",
+    "type": "strength",
+    "equipment": [
+      "dumbbell"
+    ],
+    "primaryMuscles": [
+      "shoulders"
+    ],
+    "secondaryMuscles": [
+      "triceps"
+    ],
+    "difficulty": "intermediate",
+    "variations": [
+      "Barbell Overhead Press",
+      "Arnold Press"
+    ],
+    "instructions": "Press dumbbells from shoulder height to overhead, keeping core tight. Lower back down with control.",
+    "videoURL": null,
+    "imageNames": [
+      "overhead_press_1"
+    ],
+    "duration": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "pyramidType": "ascending",
+    "tempo": "2-1-2",
+    "restBetweenSets": 60,
+    "notes": "Avoid arching the lower back.",
+    "isUserCreated": false
+  },
+  {
+    "id": "9b796934-70f8-4631-87bf-cb6c62e0791f",
+    "name": "Romanian Deadlift",
+    "type": "strength",
+    "equipment": [
+      "barbell"
+    ],
+    "primaryMuscles": [
+      "hamstrings",
+      "glutes"
+    ],
+    "secondaryMuscles": [
+      "lower back"
+    ],
+    "difficulty": "intermediate",
+    "variations": [
+      "Dumbbell RDL"
+    ],
+    "instructions": "Hold barbell at hip level. Lower barbell while keeping legs mostly straight, then return to standing.",
+    "videoURL": null,
+    "imageNames": [
+      "rdl_1"
+    ],
+    "duration": null,
+    "defaultSets": 4,
+    "defaultReps": 10,
+    "pyramidType": "ascending",
+    "tempo": "3-1-2",
+    "restBetweenSets": 90,
+    "notes": "Keep spine neutral and core braced.",
+    "isUserCreated": false
+  },
+  {
+    "id": "f53dab40-6305-4ca3-ab72-5d043a74bbd8",
+    "name": "Lunge",
+    "type": "strength",
+    "equipment": [
+      "dumbbell"
+    ],
+    "primaryMuscles": [
+      "quadriceps",
+      "glutes"
+    ],
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "difficulty": "beginner",
+    "variations": [
+      "Walking Lunge",
+      "Reverse Lunge"
+    ],
+    "instructions": "Step forward and lower hips until both knees bent at 90\u00b0. Push back to starting position.",
+    "videoURL": null,
+    "imageNames": [
+      "lunge_1"
+    ],
+    "duration": null,
+    "defaultSets": 3,
+    "defaultReps": 12,
+    "pyramidType": null,
+    "tempo": "2-1-2",
+    "restBetweenSets": 60,
+    "notes": "Avoid knee going past toes.",
+    "isUserCreated": false
+  },
+  {
+    "id": "695dffb8-5f13-49a8-a2f9-28ad53e03d97",
+    "name": "Leg Press",
+    "type": "machine",
+    "equipment": [
+      "leg press machine"
+    ],
+    "primaryMuscles": [
+      "quadriceps"
+    ],
+    "secondaryMuscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "difficulty": "beginner",
+    "variations": [
+      "Single-Leg Press"
+    ],
+    "instructions": "Push platform away using your legs, keeping knees aligned with toes.",
+    "videoURL": null,
+    "imageNames": [
+      "leg_press_1"
+    ],
+    "duration": null,
+    "defaultSets": 4,
+    "defaultReps": 10,
+    "pyramidType": "ascending",
+    "tempo": "2-1-2",
+    "restBetweenSets": 75,
+    "notes": "Don\u2019t lock your knees at the top.",
+    "isUserCreated": false
+  },
+  {
+    "id": "4c8ec744-5eb1-4480-ac3f-980bc74db121",
+    "name": "Plank",
+    "type": "core",
+    "equipment": [
+      "mat"
+    ],
+    "primaryMuscles": [
+      "core"
+    ],
+    "secondaryMuscles": [
+      "shoulders"
+    ],
+    "difficulty": "beginner",
+    "variations": [
+      "Side Plank"
+    ],
+    "instructions": "Hold a straight line from head to heels, supporting weight on forearms and toes.",
+    "videoURL": null,
+    "imageNames": [
+      "plank_1"
+    ],
+    "duration": 60,
+    "defaultSets": 3,
+    "defaultReps": null,
+    "pyramidType": null,
+    "tempo": null,
+    "restBetweenSets": 45,
+    "notes": "Keep hips level and core tight.",
+    "isUserCreated": false
+  },
+  {
+    "id": "69115bac-4ef2-4f2e-86e3-cc4181f1f940",
+    "name": "Crunch",
+    "type": "core",
+    "equipment": [
+      "mat"
+    ],
+    "primaryMuscles": [
+      "abs"
+    ],
+    "secondaryMuscles": null,
+    "difficulty": "beginner",
+    "variations": [
+      "Reverse Crunch"
+    ],
+    "instructions": "Lie on back with knees bent. Curl upper body towards knees, then slowly return.",
+    "videoURL": null,
+    "imageNames": [
+      "crunch_1"
+    ],
+    "duration": null,
+    "defaultSets": 3,
+    "defaultReps": 15,
+    "pyramidType": null,
+    "tempo": "2-1-2",
+    "restBetweenSets": 45,
+    "notes": "Avoid pulling neck with hands.",
+    "isUserCreated": false
+  },
+  {
+    "id": "8cf3d8c7-120b-456d-a491-5ac0ace5fe2b",
+    "name": "Cool Down Stretch",
+    "type": "stretch",
+    "equipment": [
+      "mat"
+    ],
+    "primaryMuscles": [
+      "full body"
+    ],
+    "secondaryMuscles": null,
+    "difficulty": "beginner",
+    "variations": [
+      "Seated Forward Fold"
+    ],
+    "instructions": "Perform full-body stretches focusing on major muscle groups post-workout.",
+    "videoURL": null,
+    "imageNames": [
+      "stretch_1"
+    ],
+    "duration": 180,
+    "defaultSets": 1,
+    "defaultReps": null,
+    "pyramidType": null,
+    "tempo": null,
+    "restBetweenSets": null,
+    "notes": "Hold each stretch for 20\u201330 seconds.",
+    "isUserCreated": false
+  }
+]
